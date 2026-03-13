@@ -29,7 +29,7 @@ string removePunctuation(const string& str) {
 
 int main() {
     string input;
-    cout << "Введитеdedcxe строку: ";
+    cout << "Ввепввруоподите строку: ";
     getline(cin, input);
 
     cout << removePunctuation(input) << endl;
